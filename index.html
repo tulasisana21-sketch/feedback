@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Feedback Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="form-card">
+      <div class="top-line"></div>
+      <p class="eyebrow">STUDENT VOICE</p>
+      <h1>Share Your Feedback</h1>
+      <p class="intro">Your thoughts help us make the learning experience better.</p>
+
+      <form id="feedbackForm">
+        <div class="field-row">
+          <div class="field">
+            <label for="studentName">Student name</label>
+            <input id="studentName" name="studentName" type="text" placeholder="Enter your name" required>
+          </div>
+          <div class="field">
+            <label for="studentId">Student ID</label>
+            <input id="studentId" name="studentId" type="text" placeholder="e.g. 24A01">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="department">Department</label>
+          <select id="department" name="department" required>
+            <option value="">Choose your department</option>
+            <option>Computer Science</option>
+            <option>Information Technology</option>
+            <option>Electronics</option>
+            <option>Mechanical</option>
+            <option>Civil</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>How was your learning experience?</label>
+          <div class="rating-options">
+            <label><input type="radio" name="rating" value="Excellent" required><span>Excellent</span></label>
+            <label><input type="radio" name="rating" value="Good"><span>Good</span></label>
+            <label><input type="radio" name="rating" value="Average"><span>Average</span></label>
+            <label><input type="radio" name="rating" value="Needs improvement"><span>Needs improvement</span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="comments">Your feedback</label>
+          <textarea id="comments" name="comments" rows="4" placeholder="Tell us what went well or what we can improve..." required></textarea>
+        </div>
+
+        <button type="submit">Submit feedback <span aria-hidden="true">→</span></button>
+        <p id="formMessage" class="message" role="status" aria-live="polite"></p>
+      </form>
+      <p class="privacy-note">Demo project · Your feedback stays in this browser session only.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
